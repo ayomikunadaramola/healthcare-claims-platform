@@ -1,0 +1,7 @@
+pandas
+faker
+psycopg2-binary
+sqlalchemy
+streamlit
+dbt-postgres
+python-dotenv

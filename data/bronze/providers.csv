@@ -1,0 +1,301 @@
+provider_id,provider_name,provider_type,city,rating
+1,Curtis and Sons,Clinic,Benin City,4.71
+2,"Copeland, Garcia and Perez",Pharmacy,Lagos,3.72
+3,"Ryan, Chavez and Nash",Pharmacy,Benin City,2.51
+4,"Robertson, Walton and Wilson",Pharmacy,Ibadan,2.51
+5,Reynolds-Davis,Clinic,Abuja,4.65
+6,"Logan, Hamilton and Ross",Hospital,Port Harcourt,4.51
+7,Jones-Ruiz,Diagnostic Center,Lagos,3.06
+8,Smith-Quinn,Clinic,Benin City,3.49
+9,Norton Ltd,Clinic,Port Harcourt,2.85
+10,"Drake, Whitehead and Young",Hospital,Benin City,2.81
+11,West-Wolf,Pharmacy,Benin City,3.64
+12,Phelps and Sons,Pharmacy,Benin City,3.52
+13,Lewis-Randolph,Hospital,Abuja,4.1
+14,"Mullen, Harris and Payne",Pharmacy,Port Harcourt,3.03
+15,Adams Ltd,Pharmacy,Lagos,4.2
+16,"Mcdonald, Thompson and Moore",Clinic,Abuja,3.71
+17,"Snyder, Walton and Palmer",Diagnostic Center,Abuja,4.68
+18,"Jones, Pierce and Gutierrez",Diagnostic Center,Ibadan,3.2
+19,"Wood, Perez and Keith",Diagnostic Center,Port Harcourt,4.88
+20,Deleon-Gardner,Diagnostic Center,Port Harcourt,2.66
+21,Thomas PLC,Pharmacy,Ibadan,3.59
+22,"Nguyen, Howard and Johnson",Hospital,Benin City,2.89
+23,Clayton-Dalton,Hospital,Ibadan,4.77
+24,Miller Group,Clinic,Lagos,3.38
+25,"Pitts, Neal and Mathis",Clinic,Port Harcourt,2.83
+26,Kennedy-Chang,Pharmacy,Ibadan,4.45
+27,Estrada-White,Diagnostic Center,Abuja,4.25
+28,Miller-Woodward,Hospital,Benin City,5.0
+29,Lambert Group,Diagnostic Center,Ibadan,4.57
+30,Garrett Ltd,Pharmacy,Abuja,3.58
+31,Richardson-Crawford,Pharmacy,Benin City,4.03
+32,Oneill-Hebert,Clinic,Lagos,4.36
+33,Miller-Garcia,Diagnostic Center,Benin City,4.12
+34,Cross-Chavez,Clinic,Lagos,4.65
+35,"Rhodes, Chung and Simmons",Diagnostic Center,Lagos,4.84
+36,"Riley, Hayes and Haney",Clinic,Lagos,3.85
+37,Potter and Sons,Diagnostic Center,Port Harcourt,3.62
+38,"Mason, Cummings and Petersen",Diagnostic Center,Port Harcourt,3.86
+39,Morgan Inc,Clinic,Lagos,4.88
+40,"Jenkins, Bryant and Mcclure",Clinic,Lagos,2.58
+41,"Haynes, Wright and Sanchez",Clinic,Lagos,4.78
+42,"Hopkins, Smith and Hammond",Diagnostic Center,Ibadan,2.88
+43,Gay-Ortega,Pharmacy,Abuja,3.91
+44,"Gonzalez, Brooks and Wilson",Pharmacy,Lagos,4.28
+45,Mata-Mathews,Clinic,Port Harcourt,4.53
+46,Lowery-Anthony,Clinic,Benin City,4.05
+47,Brown-Griffith,Clinic,Lagos,3.19
+48,Lindsey-Lopez,Hospital,Abuja,4.39
+49,Gross Ltd,Diagnostic Center,Abuja,4.05
+50,Miller PLC,Diagnostic Center,Benin City,3.57
+51,"Hall, Jensen and Alvarado",Hospital,Lagos,3.37
+52,"Lee, Clark and Harvey",Pharmacy,Abuja,4.22
+53,"Moon, Kennedy and Sullivan",Hospital,Abuja,2.56
+54,Cannon Group,Clinic,Lagos,3.75
+55,"Fleming, Haas and Moreno",Hospital,Port Harcourt,3.99
+56,"Rodriguez, Cochran and Jackson",Pharmacy,Lagos,3.03
+57,Morales PLC,Clinic,Abuja,4.99
+58,"Navarro, Bell and King",Hospital,Benin City,4.99
+59,"Wright, Moss and Brown",Pharmacy,Port Harcourt,4.64
+60,Hughes and Sons,Pharmacy,Benin City,4.87
+61,"Huang, Mullins and Anderson",Clinic,Port Harcourt,2.54
+62,Walsh-Stark,Hospital,Abuja,4.74
+63,Hamilton Ltd,Pharmacy,Ibadan,3.15
+64,Wells Inc,Diagnostic Center,Port Harcourt,4.57
+65,Jenkins-Johnson,Pharmacy,Ibadan,4.77
+66,Wolfe Ltd,Clinic,Lagos,3.29
+67,Smith-Andrews,Clinic,Lagos,3.27
+68,"Alvarez, Torres and Kelly",Pharmacy,Ibadan,3.93
+69,"Lewis, Sanders and Heath",Diagnostic Center,Benin City,4.84
+70,"Nelson, Young and Schroeder",Diagnostic Center,Abuja,4.22
+71,Brewer-Jones,Pharmacy,Benin City,4.29
+72,"Ball, Hernandez and Vargas",Diagnostic Center,Abuja,4.88
+73,Walker LLC,Clinic,Abuja,2.75
+74,Mckenzie Group,Hospital,Abuja,4.22
+75,Murphy Ltd,Pharmacy,Ibadan,3.26
+76,Peterson-Williams,Pharmacy,Benin City,2.57
+77,"Beasley, Greer and Good",Clinic,Lagos,4.57
+78,Bentley-Bradshaw,Diagnostic Center,Benin City,3.47
+79,Mclaughlin-Lucas,Pharmacy,Benin City,3.63
+80,"Smith, Stewart and Davis",Hospital,Port Harcourt,3.49
+81,"Davis, Galloway and Perez",Pharmacy,Lagos,2.65
+82,Johnson and Sons,Pharmacy,Lagos,3.41
+83,Dixon Group,Diagnostic Center,Lagos,3.77
+84,King LLC,Hospital,Abuja,2.56
+85,Sims-Martin,Pharmacy,Abuja,3.65
+86,"White, Juarez and Howard",Diagnostic Center,Benin City,4.9
+87,Ferrell LLC,Clinic,Ibadan,4.81
+88,Burke LLC,Pharmacy,Benin City,3.36
+89,White-Smith,Diagnostic Center,Lagos,3.15
+90,Cook-Scott,Diagnostic Center,Lagos,4.57
+91,Rodriguez-Rogers,Hospital,Benin City,3.5
+92,"Parker, Peterson and Lopez",Diagnostic Center,Port Harcourt,4.67
+93,"Quinn, Garrett and Jenkins",Pharmacy,Benin City,4.85
+94,Dyer and Sons,Diagnostic Center,Ibadan,4.01
+95,Schneider-Sims,Clinic,Port Harcourt,2.97
+96,Green-Delgado,Hospital,Benin City,2.68
+97,Jones-Douglas,Hospital,Port Harcourt,3.45
+98,"Raymond, Johnson and Herman",Hospital,Abuja,3.52
+99,Jarvis LLC,Pharmacy,Benin City,3.98
+100,Washington Inc,Clinic,Lagos,3.12
+101,Burke-Miller,Pharmacy,Benin City,4.85
+102,"Hayes, Brooks and Herring",Clinic,Ibadan,2.97
+103,"Mcknight, Ingram and Smith",Clinic,Ibadan,4.04
+104,"Anderson, Ryan and Friedman",Clinic,Abuja,3.42
+105,"Jones, Hill and Harrison",Hospital,Abuja,4.87
+106,"Gonzales, Jenkins and Madden",Hospital,Lagos,3.78
+107,"Davis, Conway and Smith",Diagnostic Center,Ibadan,2.63
+108,"Carter, Gardner and Warren",Hospital,Port Harcourt,4.28
+109,Guzman-Heath,Pharmacy,Ibadan,4.41
+110,Valencia Inc,Pharmacy,Ibadan,3.59
+111,Cruz-Kerr,Pharmacy,Ibadan,4.02
+112,Patel Ltd,Clinic,Ibadan,2.98
+113,"Murphy, Wilson and Schwartz",Clinic,Abuja,3.6
+114,Parsons-Garcia,Diagnostic Center,Benin City,4.39
+115,Cortez-Norton,Clinic,Ibadan,3.81
+116,West LLC,Hospital,Port Harcourt,3.65
+117,"Wright, Thompson and Price",Pharmacy,Lagos,4.27
+118,Espinoza Inc,Hospital,Abuja,3.8
+119,Miller-Thomas,Hospital,Lagos,4.03
+120,Brown-Scott,Hospital,Lagos,3.35
+121,Casey and Sons,Diagnostic Center,Port Harcourt,4.47
+122,Smith Ltd,Pharmacy,Abuja,2.69
+123,"Rubio, Graham and Perez",Pharmacy,Benin City,3.78
+124,Hicks PLC,Pharmacy,Abuja,2.97
+125,"Morse, Gonzalez and Torres",Hospital,Port Harcourt,2.52
+126,Cooley LLC,Hospital,Benin City,4.18
+127,Anderson-Frazier,Clinic,Port Harcourt,4.24
+128,Banks Inc,Pharmacy,Lagos,4.61
+129,Duffy-Wilson,Hospital,Lagos,2.8
+130,Adkins-Dennis,Clinic,Port Harcourt,4.0
+131,"Johnson, Coleman and Jones",Pharmacy,Ibadan,3.74
+132,"Luna, Mays and Acosta",Clinic,Abuja,4.1
+133,"Gallagher, Mercado and Parsons",Diagnostic Center,Port Harcourt,3.68
+134,"Dixon, Phillips and Robles",Diagnostic Center,Lagos,4.11
+135,Mccarthy and Sons,Hospital,Ibadan,4.26
+136,Kirk-Hernandez,Diagnostic Center,Ibadan,3.81
+137,Johnson-Perez,Clinic,Port Harcourt,4.18
+138,Reyes-Wright,Pharmacy,Port Harcourt,3.71
+139,Johnson and Sons,Pharmacy,Ibadan,4.17
+140,"Irwin, Russell and Castillo",Clinic,Lagos,2.94
+141,Miller LLC,Hospital,Abuja,2.57
+142,Tanner PLC,Pharmacy,Ibadan,3.61
+143,"Stuart, Boyd and Sanford",Clinic,Benin City,3.26
+144,Gonzalez Inc,Pharmacy,Lagos,4.03
+145,Scott PLC,Clinic,Lagos,4.01
+146,Knight and Sons,Diagnostic Center,Abuja,4.92
+147,"Wilson, Nichols and White",Clinic,Port Harcourt,4.05
+148,Thompson-Duffy,Pharmacy,Ibadan,2.97
+149,Rojas PLC,Clinic,Abuja,2.65
+150,"Adams, Kramer and Pierce",Diagnostic Center,Benin City,4.11
+151,Taylor-Harrington,Clinic,Abuja,4.64
+152,Zimmerman-Price,Hospital,Ibadan,2.53
+153,Watson Inc,Diagnostic Center,Lagos,2.79
+154,Pacheco-Stewart,Diagnostic Center,Benin City,4.34
+155,Griffith and Sons,Diagnostic Center,Benin City,2.64
+156,Johnson Group,Clinic,Ibadan,2.71
+157,"Leach, Garcia and Wilkinson",Hospital,Abuja,4.5
+158,"Schwartz, Melton and Leonard",Hospital,Port Harcourt,4.04
+159,Cochran-Williams,Hospital,Port Harcourt,3.17
+160,Abbott Group,Clinic,Lagos,3.11
+161,Juarez-Williamson,Clinic,Ibadan,4.25
+162,Gonzalez-Davis,Clinic,Port Harcourt,4.3
+163,Ortiz-Walker,Pharmacy,Lagos,3.5
+164,Taylor-Marquez,Hospital,Lagos,3.2
+165,Hendricks PLC,Hospital,Ibadan,4.1
+166,Fowler-Neal,Pharmacy,Abuja,4.35
+167,"Molina, Schaefer and Murray",Pharmacy,Benin City,3.0
+168,"Kim, Morgan and Morrison",Hospital,Lagos,3.17
+169,Hutchinson Ltd,Diagnostic Center,Port Harcourt,2.84
+170,Burns Inc,Diagnostic Center,Lagos,4.65
+171,Torres LLC,Diagnostic Center,Ibadan,3.51
+172,Hunt LLC,Hospital,Benin City,3.13
+173,Parker and Sons,Diagnostic Center,Port Harcourt,4.08
+174,"Allen, Fleming and Wilson",Diagnostic Center,Port Harcourt,3.41
+175,Johnson and Sons,Diagnostic Center,Abuja,3.52
+176,Walker Inc,Pharmacy,Ibadan,2.95
+177,"Johnson, Vazquez and Bailey",Pharmacy,Benin City,3.03
+178,"Zamora, Patterson and Young",Pharmacy,Abuja,3.23
+179,"Spencer, Norman and Shepherd",Clinic,Abuja,3.28
+180,"Williams, Hawkins and Leon",Clinic,Abuja,3.03
+181,Grant LLC,Clinic,Lagos,4.58
+182,Carrillo Inc,Pharmacy,Port Harcourt,3.88
+183,"Pena, Wright and Cunningham",Pharmacy,Ibadan,2.51
+184,Miller-Lee,Clinic,Lagos,4.83
+185,Thompson Inc,Clinic,Ibadan,3.09
+186,Weaver Ltd,Diagnostic Center,Lagos,4.69
+187,"Lewis, Moore and Coleman",Diagnostic Center,Lagos,2.92
+188,Cole Ltd,Hospital,Benin City,3.16
+189,Gibson-Hardy,Diagnostic Center,Lagos,3.05
+190,"Valdez, Mccoy and Fletcher",Hospital,Ibadan,4.21
+191,Macdonald-Carter,Diagnostic Center,Benin City,4.0
+192,Walker-Vasquez,Clinic,Lagos,2.87
+193,Clark Ltd,Diagnostic Center,Port Harcourt,4.94
+194,Lambert-Anderson,Diagnostic Center,Benin City,3.79
+195,Jones and Sons,Pharmacy,Benin City,3.22
+196,Nguyen-Mcgrath,Clinic,Abuja,3.2
+197,Vasquez-Mccarty,Diagnostic Center,Abuja,3.16
+198,Atkinson Ltd,Hospital,Abuja,2.81
+199,Owens Group,Clinic,Benin City,3.0
+200,"Stein, Burke and Moore",Pharmacy,Benin City,4.37
+201,"Rivera, Dixon and Kim",Hospital,Ibadan,4.77
+202,Macias PLC,Pharmacy,Port Harcourt,4.38
+203,"Bailey, Peterson and Hall",Clinic,Ibadan,3.75
+204,Smith-Le,Pharmacy,Benin City,3.51
+205,Monroe-Ross,Clinic,Port Harcourt,4.25
+206,Bell-Richardson,Clinic,Lagos,2.67
+207,"Delacruz, Orozco and Hardy",Hospital,Lagos,3.5
+208,"Collier, Casey and Carr",Hospital,Ibadan,2.76
+209,Moore-Walker,Diagnostic Center,Lagos,4.57
+210,Morris-Elliott,Hospital,Benin City,3.76
+211,"Higgins, Watts and Green",Clinic,Ibadan,3.82
+212,Ross-Case,Diagnostic Center,Port Harcourt,4.61
+213,"Ramirez, Shah and Martinez",Diagnostic Center,Benin City,3.93
+214,King-Porter,Hospital,Ibadan,3.52
+215,York Ltd,Diagnostic Center,Ibadan,2.52
+216,Hawkins-Bullock,Pharmacy,Benin City,3.44
+217,"Mueller, Carney and Miller",Hospital,Abuja,4.59
+218,George-Russo,Diagnostic Center,Port Harcourt,2.86
+219,Oliver-Franklin,Diagnostic Center,Benin City,2.63
+220,Robertson-Wilkerson,Pharmacy,Port Harcourt,3.17
+221,Gibbs and Sons,Hospital,Lagos,2.52
+222,"Davis, Zavala and Clayton",Hospital,Benin City,4.17
+223,"Anderson, Mcbride and Crawford",Hospital,Abuja,4.25
+224,Hale-Richardson,Clinic,Ibadan,4.59
+225,Rodriguez Group,Pharmacy,Port Harcourt,3.11
+226,Brown PLC,Hospital,Abuja,3.95
+227,Townsend-Robinson,Pharmacy,Benin City,3.75
+228,"Ramos, Murphy and Campbell",Hospital,Benin City,2.71
+229,Webb-Reed,Diagnostic Center,Lagos,4.32
+230,Webster-Suarez,Diagnostic Center,Port Harcourt,3.87
+231,"Johnson, Allen and Hall",Diagnostic Center,Lagos,4.9
+232,Hudson Ltd,Hospital,Abuja,4.29
+233,Sellers-Hansen,Clinic,Abuja,2.68
+234,Smith Ltd,Hospital,Port Harcourt,4.06
+235,"Thompson, Mitchell and Rodriguez",Clinic,Lagos,2.79
+236,"Mclean, Greene and Brown",Diagnostic Center,Port Harcourt,2.87
+237,"Black, Mcconnell and Galvan",Hospital,Ibadan,3.93
+238,Conrad-Booth,Hospital,Abuja,3.13
+239,Larson-Wu,Clinic,Abuja,4.58
+240,"Brooks, Moore and Jones",Hospital,Abuja,3.83
+241,Rojas PLC,Pharmacy,Abuja,3.35
+242,Pollard-Fernandez,Clinic,Benin City,2.52
+243,Cox-Oliver,Diagnostic Center,Benin City,3.04
+244,Castillo-English,Clinic,Port Harcourt,4.39
+245,Holland-Williams,Hospital,Benin City,4.5
+246,"Daniel, Gonzalez and Scott",Hospital,Port Harcourt,4.8
+247,White Ltd,Diagnostic Center,Ibadan,3.78
+248,Rogers LLC,Hospital,Lagos,4.81
+249,Clark-Kelley,Hospital,Ibadan,4.06
+250,Larson Group,Pharmacy,Ibadan,3.4
+251,"Moran, Jenkins and Rodriguez",Diagnostic Center,Port Harcourt,3.62
+252,"Brown, Hall and Edwards",Hospital,Benin City,4.94
+253,"Warner, Cannon and Romero",Pharmacy,Abuja,3.52
+254,Jackson-Barnett,Clinic,Ibadan,2.93
+255,Lewis Group,Pharmacy,Lagos,4.15
+256,Hogan Inc,Clinic,Benin City,2.88
+257,Solis-Prince,Hospital,Port Harcourt,3.25
+258,"Craig, Bender and Roman",Clinic,Abuja,4.74
+259,White-Brown,Hospital,Ibadan,3.78
+260,Long-Cannon,Diagnostic Center,Abuja,4.93
+261,Griffin and Sons,Clinic,Port Harcourt,3.66
+262,"Munoz, Park and Gutierrez",Pharmacy,Benin City,2.94
+263,"Brown, Hayes and Thomas",Clinic,Abuja,4.3
+264,"King, Mcfarland and Bowman",Diagnostic Center,Lagos,3.41
+265,Cortez-Payne,Pharmacy,Port Harcourt,3.68
+266,Jackson PLC,Pharmacy,Abuja,3.41
+267,"Hughes, Stewart and Clarke",Clinic,Benin City,4.48
+268,"Ramos, Thomas and Whitaker",Hospital,Benin City,3.51
+269,Franklin-Morse,Hospital,Abuja,4.87
+270,"Jones, Diaz and Rivera",Pharmacy,Abuja,2.56
+271,"Williams, Moss and Hawkins",Clinic,Port Harcourt,2.55
+272,Gates-Fisher,Pharmacy,Port Harcourt,3.46
+273,"Hernandez, Soto and Copeland",Diagnostic Center,Ibadan,4.45
+274,Stuart LLC,Hospital,Benin City,3.9
+275,"Carrillo, Morrison and Hogan",Diagnostic Center,Ibadan,2.63
+276,Rodriguez Group,Diagnostic Center,Abuja,3.98
+277,Cummings-Peterson,Pharmacy,Abuja,3.65
+278,Myers-Fisher,Pharmacy,Ibadan,4.81
+279,"Combs, Sherman and Flores",Diagnostic Center,Lagos,3.75
+280,Shaw Inc,Clinic,Ibadan,3.2
+281,Robinson and Sons,Diagnostic Center,Abuja,3.6
+282,"Burns, Booth and Swanson",Hospital,Benin City,3.55
+283,"Robbins, Yates and Peterson",Pharmacy,Abuja,2.56
+284,"Lopez, Hobbs and Golden",Clinic,Ibadan,4.16
+285,Harris LLC,Hospital,Port Harcourt,3.33
+286,Chaney-Ellison,Hospital,Lagos,3.72
+287,Coleman-Jackson,Pharmacy,Benin City,3.3
+288,Howard Ltd,Clinic,Abuja,4.19
+289,"Chen, Taylor and Owen",Diagnostic Center,Abuja,3.81
+290,"Thompson, Heath and Henry",Hospital,Abuja,4.62
+291,Martin and Sons,Hospital,Port Harcourt,2.99
+292,Skinner Inc,Hospital,Benin City,3.12
+293,Maynard Inc,Pharmacy,Benin City,2.92
+294,York-Parker,Diagnostic Center,Abuja,2.91
+295,Griffith-Daniels,Diagnostic Center,Ibadan,2.7
+296,Levine-Shea,Hospital,Ibadan,4.59
+297,Pearson and Sons,Hospital,Ibadan,3.42
+298,"Williams, Watson and Green",Hospital,Ibadan,4.23
+299,Bird Inc,Pharmacy,Ibadan,2.86
+300,Clark LLC,Pharmacy,Benin City,3.45
